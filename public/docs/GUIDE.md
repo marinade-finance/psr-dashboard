@@ -639,7 +639,7 @@ Composition — let you click their title to jump there.
   validator — the label in the UI reads "Activated Marinade stake"),
   Target Marinade stake (what the auction wants you to have), Max stake
   wanted (your [self-imposed cap](#stake-wanted) — only shown when set
-  above 0; a cap of 0 means you opted out and the row is hidden), and
+  above 0; 0 or unset means no cap and the row is hidden), and
   Expected change next epoch (signed delta — green for gains, red for
   losses). Losses come mostly from falling out of the auction; a small
   share is the natural-turnover share spread pro-rata across all
